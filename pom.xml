@@ -16,6 +16,10 @@
         <module>hello-without-security</module>
         <module>hello-with-security</module>
         <module>hello-with-custom-security-config</module>
+        <module>sesssion-management</module>
+        <module>sesssion-management/maximum-sessions</module>
+        <module>acl</module>
+        <module>sesssion-management/maximum-sessions-prevent-login</module>
     </modules>
     <packaging>pom</packaging>
     <description>spring-security-demo</description>
