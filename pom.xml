@@ -19,6 +19,9 @@
         <module>acl</module>
         <module>session-management</module>
         <module>authentication</module>
+        <module>cas</module>
+        <module>jwt</module>
+        <module>observability</module>
     </modules>
     <packaging>pom</packaging>
     <description>spring-security-demo</description>
